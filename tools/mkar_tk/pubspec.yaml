@@ -1,0 +1,11 @@
+name: mkar_tk
+description: A CLI lightweight toolkit for checking chars through encodings.
+version: 0.1.1
+repository: https://github.com/halka9000stg/Act-Democists/
+environment:
+  sdk: "^3.12.0"
+dependencies:
+  archive: any
+executables:
+  mkar: mkar
+publish_to: none
