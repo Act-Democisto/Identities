@@ -1,0 +1,8 @@
+name: aris
+description: ordered ini file for script system
+version: 0.1.1
+repository: https://github.com/Act-Democists/Resources/
+environment:
+  sdk: "^3.12.0"
+dependencies:
+  ini: ^2.1.0

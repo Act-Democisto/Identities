@@ -1,11 +1,13 @@
 name: mkar_tk
-description: A CLI lightweight toolkit for checking chars through encodings.
+description: A CLI lightweight toolkit for 　to make archive files of resources.
 version: 0.1.1
-repository: https://github.com/halka9000stg/Act-Democists/
+repository: https://github.com/Act-Democists/Resources/
 environment:
   sdk: "^3.12.0"
 dependencies:
-  archive: any
+  archive: ^4.0.9
+  aris:
+    path: ./aris
 executables:
   mkar: mkar
 publish_to: none
